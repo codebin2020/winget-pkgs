@@ -1,0 +1,20 @@
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: QShiftLabs.qshift
+PackageVersion: 0.2.68
+InstallerType: zip
+NestedInstallerType: portable
+NestedInstallerFiles:
+- RelativeFilePath: qshift.exe
+  PortableCommandAlias: qshift
+Commands:
+- qshift
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/qshiftlabs/qshift/releases/download/v0.2.68/qshift_windows_amd64.zip
+  InstallerSha256: 46408985CDBE771AC135F77339A0F7591690F9B2250EB6A40413D1925C79EBDB
+- Architecture: arm64
+  InstallerUrl: https://github.com/qshiftlabs/qshift/releases/download/v0.2.68/qshift_windows_arm64.zip
+  InstallerSha256: E8915EA43614D56349641BBC3D28AEDD9AC59BE542A0B5F00E0B144A56578DF2
+ManifestType: installer
+ManifestVersion: 1.28.0
